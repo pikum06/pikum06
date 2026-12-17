@@ -3,6 +3,8 @@
 # Piyush Kumar 
 ### Financial Economics · Quantitative Finance · Econometrics · Computational Research
 
+**Incoming Visiting Fellow | MIT Sloan School of Management | Spring 2027**
+
 <br/>
 
 <!-- Standalone Centered Visual Banner -->
