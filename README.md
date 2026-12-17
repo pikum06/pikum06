@@ -1,6 +1,7 @@
 <div align="center">
 
-# ⚡ Piyush Kumar | Quant Finance & AI Specialist ⚡
+# Piyush Kumar 
+### Financial Economics · Quantitative Finance · Econometrics · Computational Research
 
 <br/>
 
