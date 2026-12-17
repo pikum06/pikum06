@@ -3,9 +3,21 @@
 # Piyush Kumar 
 ### Financial Economics · Quantitative Finance · Econometrics · Computational Research
 
-**Incoming Visiting Fellow | MIT Sloan School of Management | Spring 2027**
+**Visiting Fellow | MIT Sloan School of Management | Spring 2027**
 
 <br/>
+
+<p>
+  <a href="https://pikum06.github.io/">
+    <img src="https://img.shields.io/badge/Academic%20Website-Visit-315b83?style=for-the-badge" />
+  </a>
+  <a href="https://github.com/pikum06">
+    <img src="https://img.shields.io/badge/GitHub-Repositories-181717?style=for-the-badge&logo=github" />
+  </a>
+  <a href="https://papers.ssrn.com/sol3/cf_dev/AbsByAuth.cfm?per_id=12745068">
+    <img src="https://img.shields.io/badge/SSRN-Research%20Papers-154881?style=for-the-badge" />
+  </a>
+</p>
 
 <!-- Standalone Centered Visual Banner -->
 <img src="https://github.com/user-attachments/assets/186c4b26-c028-4127-9f3a-cffb1134459f" alt="Floating Astronaut" width="500"/>
@@ -17,22 +29,16 @@
 ---
 
 ## 🚀 <b> ABOUT & RESEARCH FOCUS </b> </h3>
-<p align="center"><b> WIPO Patent Holder • Independent Quantitative Researcher </b></p>
-<p align="left"><b>🏥 Healthcare & Household Economics</b></p>
-<blockquote align="left">
-<i>"Formulating multi-stakeholder equilibrium models and structural default frameworks, aligning value-based precision capitation incentives while quantifying household financial risks under digital search frictions."</i> 
-</blockquote>
-<p align="left"><b>📈 Quant Finance & Market Microstructure</b></p>
-<blockquote align="left">
-<i>"Translating behavioral observations, such as the 'Experience Effect'—into programmatic circuit breakers that preserve institutional solvency during periods of acute market panic."</i>
-</blockquote>
-<ul align="left">
-<li>🏥 <b>Healthcare & Household Econ</b>: Multi-stakeholder precision capitation equilibrium models, digital rental search mortgage risk indicators, and health capital accumulation dynamics.</li>
-<li>🔐 <b>Web3 & Cryptography</b>: TEE-isolated biometric salt generation (<code>WIPO PCT/IB2026/058453</code>), cross-chain $SECP256k1$ key derivation, and TensorFlow-GNN bytecode auditing.</li>
-<li>⚡ <b>Quantitative Modeling</b>: Bio-signal risk dampening, physiological stress ($RMSSD$) proxies, and Behavioral Volatility Index ($BVI$) mechanics.</li>
-</ul>
 
-</div>
+I am an independent researcher working at the intersection of **financial economics, quantitative finance, econometrics, and computational methods**.
+
+My research examines how market structure, investor behavior, financial risk, institutional incentives, and emerging technologies interact across financial and economic systems.
+
+My work combines economic modeling, econometric analysis, time-series methods, machine learning, and software engineering to develop theoretical frameworks, empirical investigations, and computational prototypes.
+
+I hold a Bachelor of Technology (Honours) in Computer Science Engineering and a Master of Business Administration specializing in Finance and Information Technology from Amity University, Noida.
+
+I am also an incoming Visiting Fellow at the **MIT Sloan School of Management for Spring 2027**.
 
 <div align="left">
   
