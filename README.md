@@ -26,53 +26,84 @@ My work combines economic modeling, econometric analysis, time-series methods, m
 
 I hold a Bachelor of Technology (Honours) in Computer Science Engineering and a Master of Business Administration specializing in Finance and Information Technology from Amity University, Noida.
 
-I am also an Visiting Fellow at the **MIT Sloan School of Management for Spring 2027**.
+---
 
 <div align="left">
   
-## Selected Research & Computational Projects
 
-### 1. Behavioral–Microstructure Matching Engine
+## 🔭 Research Questions That Drive My Work
 
-**Financial Economics · Market Microstructure · Computational Modeling**
+I am interested in questions that sit at the intersection of economic behavior, financial systems, and computational intelligence.
 
-An analytical and computational framework examining limit order book dynamics, behavioral influences on liquidity, market matching mechanisms, and price formation.
+<table>
+<tr>
+<td width="50%" valign="top">
 
-[Repository](https://github.com/pikum06/behavioral-microstructure-matching-engine-demo)
+### 📈 Markets & Human Behavior
 
-### 2. Hormone-Responsive Smart Portfolios (HRSP)
+- How do investor experiences and behavioral biases shape market liquidity?
+- Can behavioral signals help explain deviations in price formation?
+- How do market participants respond to volatility and financial stress?
 
-**Computational Finance · Behavioral Finance · Risk Management**
+</td>
+<td width="50%" valign="top">
 
-A portfolio-risk framework exploring the use of physiological and behavioral signals in adaptive portfolio management, including risk monitoring and leverage adjustment mechanisms.
+### 🏠 Households & Economic Decisions
 
-[Repository](https://github.com/pikum06/hormone-responsive-smart-portfolio)
+- How do digital search frictions influence housing-market outcomes?
+- What drives household mortgage default and financial vulnerability?
+- How can healthcare incentives improve resource allocation?
 
-### 3. Decentralized Biometric Identity Framework
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-**Cryptography · Digital Identity · Privacy-Preserving Systems**
+### 💹 Financial Innovation
 
-A decentralized identity architecture integrating biometric verification, cryptographic identity generation, privacy-preserving mechanisms, and cross-chain identity infrastructure.
+- How should financial protocols respond to changing market conditions?
+- What mechanisms improve stability in decentralized financial systems?
+- How can cryptography strengthen digital identity and financial infrastructure?
 
-A related international PCT patent application has been filed.
+</td>
+<td width="50%" valign="top">
 
-[Repository](https://github.com/pikum06/biometric-did-engine)
+### 🤖 Computational Economics & AI
 
-### 4. Risk-Adaptive Stablecoin Protocol
+- How can machine learning complement econometric modeling?
+- Can graph-based learning uncover structural vulnerabilities in complex systems?
+- How can large-scale datasets reveal patterns that conventional models overlook?
 
-**Digital Finance · Stablecoin Design · Financial Risk**
+</td>
+</tr>
+</table>
 
-A behavioral risk-adaptive stablecoin framework using a Behavioral Volatility Index (BVI) to assess market stress and explore dynamic transaction-fee and protocol-risk adjustment mechanisms.
+---
 
-[Repository](https://github.com/pikum06/risk-adaptive-stablecoin-bvi-demo)
+## 🧩 Connecting Economics, Mathematics & Computation
 
-### 5. GNN-Powered Smart Contract Auditor
+My approach to research brings together three complementary perspectives:
 
-**Artificial Intelligence · Graph Neural Networks · Blockchain Security**
+<div align="center">
 
-A computational framework exploring the extraction of control-flow graphs from compiled smart-contract bytecode and the application of graph-based machine learning for vulnerability analysis.
+| 🧠 Economic Reasoning | 📐 Quantitative Methods | 💻 Computational Engineering |
+|:---:|:---:|:---:|
+| Economic theory & incentives | Econometrics & time series | Machine learning & AI |
+| Behavioral modeling | Statistical inference | Algorithm design |
+| Market institutions | Risk measurement | Software & systems |
 
-[Repository](https://github.com/pikum06/gnn-smart-contract-auditor-demo)
+</div>
+
+**The objective:** Move from an economic question to a rigorous model, investigate it using data, and translate the findings into reproducible computational frameworks.
+
+---
+
+## ⚡ What I Enjoy Exploring
+
+- 📊 **Understanding markets:** The interaction between investor behavior, liquidity, volatility, and price discovery.
+- 🧮 **Building economic models:** Translating institutional incentives and individual decisions into mathematical frameworks.
+- 🧬 **Working across disciplines:** Bringing together finance, healthcare, behavioral science, and computer science.
+- 🔐 **Experimenting with emerging technologies:** Exploring how AI, cryptography, and decentralized systems can address economic and financial problems.
 
 ---
 
