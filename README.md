@@ -107,47 +107,6 @@ My approach to research brings together three complementary perspectives:
 
 ---
 
-## ⚙️ Multi-Disciplinary System Flow
-
-```mermaid
-graph LR
-    subgraph P1 ["🔐 Biometric Cross-Chain DID Engine"]
-        direction TD
-        A1[FaceNet 512d Embedding] --> B1[Hardware Enclave Salt Generator] --> C1[TEE SECP256k1 Key Derivation]
-    end
-
-    subgraph P2 ["🤖 GNN Smart Contract Auditor"]
-        direction TD
-        A2[Solana BPF Bytecode] --> B2[Control-Flow Graph Extraction] --> C2[TensorFlow-GNN Risk Score]
-    end
-
-    subgraph P3 ["⚡ Bio-Signal Trading Circuit Breaker"]
-        direction TD
-        A3[Market Volatility / VIX] & A4[Biometric Telemetry / RMSSD] --> B3[Cortisol-Beta & Decay Engine] --> C3[Dynamic Leverage Scaling]
-    end
-
-    %% Force Left-to-Right horizontal ordering across the 3 subgraphs
-    P1 ~~~ P2 ~~~ P3
-
-    %% 🟡 1st: Biometric Cross-Chain DID Engine (Yellow)
-    style A1 fill:#eab308,stroke:#000,color:#000
-    style B1 fill:#eab308,stroke:#000,color:#000
-    style C1 fill:#eab308,stroke:#000,color:#000
-
-    %% 🟢 2nd: GNN Smart Contract Auditor (Green)
-    style A2 fill:#14f195,stroke:#000,color:#000
-    style B2 fill:#14f195,stroke:#000,color:#000
-    style C2 fill:#14f195,stroke:#000,color:#000
-
-    %% 🔵 3rd: Bio-Signal Circuit Breaker (Blue)
-    style A3 fill:#3b82f6,stroke:#fff,color:#fff
-    style A4 fill:#3b82f6,stroke:#fff,color:#fff
-    style B3 fill:#3b82f6,stroke:#fff,color:#fff
-    style C3 fill:#3b82f6,stroke:#fff,color:#fff
-```
-
----
-
 ## 📊 Benchmarks & System Metrics
 
 | Research Pillar | Key Metric / Metric Indicator | Execution / Proof-of-Concept |
