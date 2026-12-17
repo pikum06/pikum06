@@ -185,7 +185,7 @@ My approach to research brings together three complementary perspectives:
 
 ## 📊 GitHub Streak Telemetry
 
-<<div align="center">
+<div align="center">
 <table>
 <tr>
 <td width="50%" align="center">
