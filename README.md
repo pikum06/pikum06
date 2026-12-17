@@ -7,18 +7,6 @@
 
 <br/>
 
-<p>
-  <a href="https://pikum06.github.io/">
-    <img src="https://img.shields.io/badge/Academic%20Website-Visit-315b83?style=for-the-badge" />
-  </a>
-  <a href="https://github.com/pikum06">
-    <img src="https://img.shields.io/badge/GitHub-Repositories-181717?style=for-the-badge&logo=github" />
-  </a>
-  <a href="https://papers.ssrn.com/sol3/cf_dev/AbsByAuth.cfm?per_id=12745068">
-    <img src="https://img.shields.io/badge/SSRN-Research%20Papers-154881?style=for-the-badge" />
-  </a>
-</p>
-
 <!-- Standalone Centered Visual Banner -->
 <img src="https://github.com/user-attachments/assets/186c4b26-c028-4127-9f3a-cffb1134459f" alt="Floating Astronaut" width="500"/>
 
@@ -38,15 +26,53 @@ My work combines economic modeling, econometric analysis, time-series methods, m
 
 I hold a Bachelor of Technology (Honours) in Computer Science Engineering and a Master of Business Administration specializing in Finance and Information Technology from Amity University, Noida.
 
-I am also an incoming Visiting Fellow at the **MIT Sloan School of Management for Spring 2027**.
+I am also an Visiting Fellow at the **MIT Sloan School of Management for Spring 2027**.
 
 <div align="left">
   
-## 🔬 Active Workbench & Current Experiments
+## Selected Research & Computational Projects
 
-- ⚡ **Bio-Signal Circuit Breakers**: Fine-tuning $RMSSD$ physiological stress thresholds against high-frequency crypto market crashes to automate leverage dampening ($10\times \rightarrow 1\times$).
-- 🛡️ **BPF Bytecode Risk Scoring**: Extracting directed control-flow graphs (CFGs) from compiled Rust/Solana binaries for real-time TensorFlow-GNN vulnerability detection.
-- 📈 **Microstructure & Experience Effect**: Calibrating smooth-decay exponential functions that map historical economic traumas against real-time order flow volatility.
+### 1. Behavioral–Microstructure Matching Engine
+
+**Financial Economics · Market Microstructure · Computational Modeling**
+
+An analytical and computational framework examining limit order book dynamics, behavioral influences on liquidity, market matching mechanisms, and price formation.
+
+[Repository](https://github.com/pikum06/behavioral-microstructure-matching-engine-demo)
+
+### 2. Hormone-Responsive Smart Portfolios (HRSP)
+
+**Computational Finance · Behavioral Finance · Risk Management**
+
+A portfolio-risk framework exploring the use of physiological and behavioral signals in adaptive portfolio management, including risk monitoring and leverage adjustment mechanisms.
+
+[Repository](https://github.com/pikum06/hormone-responsive-smart-portfolio)
+
+### 3. Decentralized Biometric Identity Framework
+
+**Cryptography · Digital Identity · Privacy-Preserving Systems**
+
+A decentralized identity architecture integrating biometric verification, cryptographic identity generation, privacy-preserving mechanisms, and cross-chain identity infrastructure.
+
+A related international PCT patent application has been filed.
+
+[Repository](https://github.com/pikum06/biometric-did-engine)
+
+### 4. Risk-Adaptive Stablecoin Protocol
+
+**Digital Finance · Stablecoin Design · Financial Risk**
+
+A behavioral risk-adaptive stablecoin framework using a Behavioral Volatility Index (BVI) to assess market stress and explore dynamic transaction-fee and protocol-risk adjustment mechanisms.
+
+[Repository](https://github.com/pikum06/risk-adaptive-stablecoin-bvi-demo)
+
+### 5. GNN-Powered Smart Contract Auditor
+
+**Artificial Intelligence · Graph Neural Networks · Blockchain Security**
+
+A computational framework exploring the extraction of control-flow graphs from compiled smart-contract bytecode and the application of graph-based machine learning for vulnerability analysis.
+
+[Repository](https://github.com/pikum06/gnn-smart-contract-auditor-demo)
 
 ---
 
@@ -181,4 +207,6 @@ graph LR
 </tr>
 </table>
 </div>
+
+---
 
